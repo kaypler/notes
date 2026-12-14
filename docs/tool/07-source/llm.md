@@ -1,5 +1,8 @@
 # LLM
 
+## Course
+- [从零开始设计智能体](https://github.com/datawhalechina/how-agentic)
+
 ## Harness
 
 ### multica
@@ -83,6 +86,10 @@ why use many token when few token do trick. Skill + local proxy for coding agent
 Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.<br>
 [github](https://github.com/cathrynlavery/diagram-design) [website](https://diagramdesign.dev/)
 
+### finesse-term
+面向开发对话的界面与交互术语对齐工具。将口语化、症状式的界面描述，转化为可以直接发给 Agent 的准确技术需求。 <br>
+[github](https://github.com/mouse-lin/finesse-term)
+
 ### gsap
 Official AI skills for GSAP. These skills teach AI coding agents how to correctly use GSAP (GreenSock Animation Platform), including best practices, common animation patterns, and plugin usage.<br>
 [github](https://github.com/greensock/gsap-skills)
@@ -142,5 +149,21 @@ Agent skills that give coding agents taste: art direction, reference images and 
 ### ui-ux-pro-max-skill
 An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.<br>
 [github](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) [website](https://www.uupm.cc/)
+
+
+## Tool
+
+### ego-lite
+The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.<br>
+[github](https://github.com/citrolabs/ego-lite) [website](https://lite.ego.app/)
+
+### sculta
+A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server<br>
+[github](https://github.com/wrong-nebula/sculta)
+
+### VoiceStudio
+VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.<br>
+[github](https://github.com/debpalash/voicestudio) [website](https://voicestudio.sh/)
+
 
 

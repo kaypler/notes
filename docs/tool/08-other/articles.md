@@ -40,6 +40,7 @@
 ## 论文
 - [Attention Is All You Need](https://arxiv.org/abs/1706.03762)
 - [A Systematic Analysis of Linguistic Features in AI-Generated English Text Detection Across Domains and Models](https://arxiv.org/abs/2606.04177)
+- [MiniMax Code: Harness Engineering for Agent Efficiency](https://arxiv.org/html/2612.13801v1)
 
 ## React
 - [How to Write a Google Maps React Component](https://www.newline.co/fullstack-react/articles/how-to-write-a-google-maps-react-component/)
