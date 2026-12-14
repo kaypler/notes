@@ -1,6 +1,8 @@
 # LLM
 
 ## Course
+- [从零手写一个 GPT](https://github.com/l0K1ngg/how-to-train-your-gpt-zh)
+- [用唐诗训练一个模型](https://github.com/zhushen12580/tangshi-gpt)
 - [从零开始设计智能体](https://github.com/datawhalechina/how-agentic)
 
 ## Harness
@@ -117,6 +119,10 @@ Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics
 ### playwright
 Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.<br>
 [github](https://github.com/microsoft/playwright) [website](https://playwright.dev/agent-cli/skills)
+
+### ponytail
+Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.<br>
+[github](https://github.com/DietrichGebert/ponytail)
 
 ### ppt-master
 AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates.<br>
