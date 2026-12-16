@@ -62,7 +62,7 @@ Academic Research Skills for Claude Code: research → write → review → revi
 
 ### AIHero
 AI Skills for Real Engineers. Include grill-me, handoff, and more.<br>
-[website](https://www.aihero.dev/skills)
+[github](https://github.com/mattpocock/skills) [website](https://www.aihero.dev/skills)
 
 ### anthropics-skills
 Public repository for Agent Skills.<br>
